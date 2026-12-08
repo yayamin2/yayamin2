@@ -10,17 +10,22 @@
   <a href="https://www.linkedin.com/in/yasminmorenomendes" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/yayamin2/study" target="_blank">
-    <img src="https://img.shields.io/badge/Meus_estudos-FF69B5?style=for-the-badge&logo=github&logoColor=white" alt="Repositório de estudos" />
-  </a>
   <a href="https://github.com/yayamin2/SimuladorFinanceiro" target="_blank">
     <img src="https://img.shields.io/badge/Simulador_Financeiro-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Simulador Financeiro" />
+  </a>
+  <a href="https://github.com/yayamin2/conversorMoeda" target="_blank">
+    <img src="https://img.shields.io/badge/Conversor_de_Moedas-FF69B4?style=for-the-badge&logo=openjdk&logoColor=white" alt="Conversor de Moedas" />
   </a>
 </p>
 
 <p align="center">
-  Trainee I na <b>Foursys</b> (Fourcamp) e estudante de Engenharia de Software na <b>Gran Faculdade</b>.<br>
-  Meu objetivo: crescer como desenvolvedora back-end, evoluindo e contribuindo com projetos cada vez maiores.
+  Trainee I em Java na <b>Foursys</b> (Fourcamp) · Estudante de Engenharia de Software na <b>UNISA</b> (início em 2027)<br>
+  Santos, SP · Brasil<br>
+  Meu objetivo: crescer como desenvolvedora back-end Java para o mercado financeiro e fintechs.
+</p>
+
+<p align="center">
+  <i>Java back-end developer in training, focused on FinTech and financial markets.</i>
 </p>
 
 ---
@@ -52,7 +57,7 @@ Sou **formada em Direito**, com pós-graduação em **Direito Corporativo e Comp
 
 ### Aprendendo agora
 
-- **Java:** sintaxe, POO e estrutura de dados
+- **Java:** POO, exceções e estrutura de dados
 - **Fundamentos de back-end**
 - **Mercado financeiro e fintechs**
 - **Git e GitHub**
@@ -61,24 +66,25 @@ Sou **formada em Direito**, com pós-graduação em **Direito Corporativo e Comp
 
 ### Projetos
 
-| Projeto | O que é | Tecnologias |
-|---------|---------|-------------|
-| 🏦 [**SistemaBancario**](https://github.com/yayamin2/SistemaBancario) *(em andamento)* | Simulador bancário no terminal com autenticação por senha, troca de contas, transferências, depósitos, saques e extrato cronológico via `LinkedList` | `Java` |
-| 📈 [**SimuladorFinanceiro**](https://github.com/yayamin2/SimuladorFinanceiro) *(em andamento)*| Simulador de renda fixa no terminal: juros compostos com aportes mensais, comparativo com juros simples e cálculo de IR pela tabela regressiva | `Java` |
-| 📚 [**study**](https://github.com/yayamin2/study) *(em andamento)* | Exercícios e anotações de estudo organizados por assunto (condicionais, repetição, arrays e matrizes) | `Java` |
-| 🍅 [**pomodoro**](https://github.com/yayamin2/pomodoro) *(em andamento)* | Aplicação web com tema de Nova York para organizar a rotina de estudos | `HTML` `CSS` `JavaScript` |
-| 🧠 [**logica-programacao**](https://github.com/yayamin2/logica-programacao) *(em andamento)* | Exercícios práticos de lógica de programação da trilha Rocketseat | `Python` |
+| Projeto | O que é | Status |
+|---------|---------|--------|
+| 🏦 [**SistemaBancario**](https://github.com/yayamin2/SistemaBancario) | Simulador bancário no terminal com autenticação por senha, troca de contas, transferências, depósitos, saques e extrato cronológico via `LinkedList` | v1 concluída |
+| 📈 [**SimuladorFinanceiro**](https://github.com/yayamin2/SimuladorFinanceiro) | Simulador de renda fixa no terminal: juros compostos com aportes mensais, comparativo com juros simples e cálculo de IR pela tabela regressiva | v1 concluída |
+| 💱 [**conversorMoeda**](https://github.com/yayamin2/conversorMoeda) | Conversor de moedas em Java com POO e `BigDecimal`: dólar, euro, iene e libra, de real para moeda e de moeda para real, com terminal colorido | Novo |
+| 🍅 [**pomodoro**](https://github.com/yayamin2/pomodoro) | Aplicação web com tema de Nova York para organizar a rotina de estudos, com pomodoro, tarefas, revisão espaçada e estatísticas | Em evolução |
+| 📚 [**study**](https://github.com/yayamin2/study) | Exercícios e anotações de estudo organizados por assunto (condicionais, repetição, arrays e matrizes) | Em evolução |
+| 🧠 [**logica-programacao**](https://github.com/yayamin2/logica-programacao) | Exercícios práticos de lógica de programação em Python | Em evolução |
 
 ---
 
 ### Hackathon Solana: Doações Transparentes
 
-Em equipe, desenvolvendo uma **vaquinha online que evita golpes**: o dinheiro fica em conta segregada e só é liberado contra comprovação de gastos, com registro público de entradas e saídas.
+Em equipe, desenvolvi uma **vaquinha online que evita golpes**: o dinheiro fica em conta segregada e só é liberado contra comprovação de gastos, com registro público de entradas e saídas.
 
-**Meu papel:** parte jurídica e de compliance. *Status: em desenvolvimento*
+**Meu papel:** parte jurídica e de compliance. *Concluído em outubro de 2026*
 
 <details>
-<summary><b>Ver o que estou elaborando</b></summary>
+<summary><b>Ver o que eu elaborei</b></summary>
 
 - Mapa regulatório e análise de normas aplicáveis (Banco Central, CVM, CDC, Marco Civil)
 - Matriz de proteção de dados (LGPD) e desenho do registro em blockchain sem dados pessoais
@@ -96,8 +102,7 @@ Apaixonada por **tênis**. Gosto de jogar e levo para o código o que a quadra e
 
 ---
 
-<details>
-<summary><b>Estatísticas do GitHub</b></summary>
+### Estatísticas do GitHub
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=yayamin2&theme=radical&hide_border=true&ring=FF69B4&fire=FF69B4&currStreakLabel=FF69B4" alt="Sequência de contribuições" />
@@ -108,15 +113,11 @@ Apaixonada por **tênis**. Gosto de jogar e levo para o código o que a quadra e
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yayamin2&theme=radical" alt="Resumo do GitHub" />
 </p>
 
-<h4 align="center">Minha Atividade no GitHub</h4>
 <p align="center">
   <a href="https://github.com/yayamin2">
     <img src="https://ghchart.rshah.org/FF69B4/yayamin2" alt="Gráfico de contribuições de yayamin2" />
   </a>
 </p>
-
-
-</details>
 
 <p align="center">
   💼 <a href="https://www.linkedin.com/in/yasminmorenomendes">Vamos conversar no LinkedIn</a>
