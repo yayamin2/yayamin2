@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  Trainee I em Java na <b>Foursys</b> (Fourcamp) · Estudante de Engenharia de Software na <b>UNISA</b> (início em 2027)<br>
+  Trainee I em Java na <b>Foursys</b> (Fourcamp) · Estudante de Engenharia de Software <br>
   Santos, SP · Brasil<br>
   Meu objetivo: crescer como desenvolvedora back-end Java para o mercado financeiro e fintechs.
 </p>
